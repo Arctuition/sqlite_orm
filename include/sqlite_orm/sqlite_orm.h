@@ -7058,6 +7058,9 @@ namespace sqlite_orm {
             void retain() {
                 ++this->_retain_count;
                 if(1 == this->_retain_count) {
+                    #if defined(__APPLE__) && defined(__IPHONE_OS_VERSION_MIN_REQUIRED)
+                        sqlite3_config(SQLITE_CONFIG_SERIALIZED);
+                    #endif
                     auto rc = sqlite3_open(this->filename.c_str(), &this->db);
                     if(rc != SQLITE_OK) {
                         throw std::system_error(std::error_code(sqlite3_errcode(this->db), get_sqlite_error_category()),
