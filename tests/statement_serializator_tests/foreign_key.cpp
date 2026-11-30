@@ -33,7 +33,7 @@ TEST_CASE("statement_serializator foreign key") {
 
             using storage_impl_t = internal::storage_impl<decltype(usersTable), decltype(visitsTable)>;
 
-            storage_impl_t storageImpl{usersTable, visitsTable};
+            storage_impl_t storageImpl{std::move(usersTable), std::move(visitsTable)};
 
             using context_t = internal::serializator_context<storage_impl_t>;
 
@@ -53,7 +53,7 @@ TEST_CASE("statement_serializator foreign key") {
 
                 using storage_impl_t = internal::storage_impl<decltype(usersTable), decltype(visitsTable)>;
 
-                storage_impl_t storageImpl{usersTable, visitsTable};
+                storage_impl_t storageImpl{std::move(usersTable), std::move(visitsTable)};
 
                 using context_t = internal::serializator_context<storage_impl_t>;
 
@@ -72,7 +72,7 @@ TEST_CASE("statement_serializator foreign key") {
 
                 using storage_impl_t = internal::storage_impl<decltype(usersTable), decltype(visitsTable)>;
 
-                storage_impl_t storageImpl{usersTable, visitsTable};
+                storage_impl_t storageImpl{std::move(usersTable), std::move(visitsTable)};
 
                 using context_t = internal::serializator_context<storage_impl_t>;
 
@@ -91,7 +91,7 @@ TEST_CASE("statement_serializator foreign key") {
 
                 using storage_impl_t = internal::storage_impl<decltype(usersTable), decltype(visitsTable)>;
 
-                storage_impl_t storageImpl{usersTable, visitsTable};
+                storage_impl_t storageImpl{std::move(usersTable), std::move(visitsTable)};
 
                 using context_t = internal::serializator_context<storage_impl_t>;
 
@@ -110,7 +110,7 @@ TEST_CASE("statement_serializator foreign key") {
 
                 using storage_impl_t = internal::storage_impl<decltype(usersTable), decltype(visitsTable)>;
 
-                storage_impl_t storageImpl{usersTable, visitsTable};
+                storage_impl_t storageImpl{std::move(usersTable), std::move(visitsTable)};
 
                 using context_t = internal::serializator_context<storage_impl_t>;
 
@@ -129,7 +129,7 @@ TEST_CASE("statement_serializator foreign key") {
 
                 using storage_impl_t = internal::storage_impl<decltype(usersTable), decltype(visitsTable)>;
 
-                storage_impl_t storageImpl{usersTable, visitsTable};
+                storage_impl_t storageImpl{std::move(usersTable), std::move(visitsTable)};
 
                 using context_t = internal::serializator_context<storage_impl_t>;
 
@@ -150,7 +150,7 @@ TEST_CASE("statement_serializator foreign key") {
 
                 using storage_impl_t = internal::storage_impl<decltype(usersTable), decltype(visitsTable)>;
 
-                storage_impl_t storageImpl{usersTable, visitsTable};
+                storage_impl_t storageImpl{std::move(usersTable), std::move(visitsTable)};
 
                 using context_t = internal::serializator_context<storage_impl_t>;
 
@@ -169,7 +169,7 @@ TEST_CASE("statement_serializator foreign key") {
 
                 using storage_impl_t = internal::storage_impl<decltype(usersTable), decltype(visitsTable)>;
 
-                storage_impl_t storageImpl{usersTable, visitsTable};
+                storage_impl_t storageImpl{std::move(usersTable), std::move(visitsTable)};
 
                 using context_t = internal::serializator_context<storage_impl_t>;
 
@@ -188,7 +188,7 @@ TEST_CASE("statement_serializator foreign key") {
 
                 using storage_impl_t = internal::storage_impl<decltype(usersTable), decltype(visitsTable)>;
 
-                storage_impl_t storageImpl{usersTable, visitsTable};
+                storage_impl_t storageImpl{std::move(usersTable), std::move(visitsTable)};
 
                 using context_t = internal::serializator_context<storage_impl_t>;
 
@@ -207,7 +207,7 @@ TEST_CASE("statement_serializator foreign key") {
 
                 using storage_impl_t = internal::storage_impl<decltype(usersTable), decltype(visitsTable)>;
 
-                storage_impl_t storageImpl{usersTable, visitsTable};
+                storage_impl_t storageImpl{std::move(usersTable), std::move(visitsTable)};
 
                 using context_t = internal::serializator_context<storage_impl_t>;
 
@@ -226,7 +226,7 @@ TEST_CASE("statement_serializator foreign key") {
 
                 using storage_impl_t = internal::storage_impl<decltype(usersTable), decltype(visitsTable)>;
 
-                storage_impl_t storageImpl{usersTable, visitsTable};
+                storage_impl_t storageImpl{std::move(usersTable), std::move(visitsTable)};
 
                 using context_t = internal::serializator_context<storage_impl_t>;
 
@@ -265,7 +265,7 @@ TEST_CASE("statement_serializator foreign key") {
 
         using storage_impl_t = internal::storage_impl<decltype(usersTable), decltype(tokensTable)>;
 
-        storage_impl_t storageImpl{usersTable, tokensTable};
+        storage_impl_t storageImpl{std::move(usersTable), std::move(tokensTable)};
 
         using context_t = internal::serializator_context<storage_impl_t>;
 
@@ -300,7 +300,7 @@ TEST_CASE("statement_serializator foreign key") {
 
         using storage_impl_t = internal::storage_impl<decltype(usersTable), decltype(visitsTable)>;
 
-        storage_impl_t storageImpl{usersTable, visitsTable};
+        storage_impl_t storageImpl{std::move(usersTable), std::move(visitsTable)};
 
         using context_t = internal::serializator_context<storage_impl_t>;
 

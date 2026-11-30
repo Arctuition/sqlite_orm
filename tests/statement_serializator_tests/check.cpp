@@ -18,7 +18,7 @@ TEST_CASE("statement_serializator check") {
 
         using storage_impl_t = internal::storage_impl<decltype(table)>;
 
-        storage_impl_t storageImpl{table};
+        storage_impl_t storageImpl{std::move(table)};
 
         using context_t = internal::serializator_context<storage_impl_t>;
 
@@ -51,7 +51,7 @@ TEST_CASE("statement_serializator check") {
                                 make_column("PRICE", &Book::price, ch));
         using storage_impl_t = internal::storage_impl<decltype(table)>;
 
-        storage_impl_t storageImpl{table};
+        storage_impl_t storageImpl{std::move(table)};
 
         using context_t = internal::serializator_context<storage_impl_t>;
 
