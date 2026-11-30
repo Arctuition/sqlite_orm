@@ -154,7 +154,7 @@ namespace sqlite_orm {
             using table_type = H;
             using super = storage_impl<Ts...>;
 
-            storage_impl(H h, Ts... ts) : super(std::forward<Ts>(ts)...), table(std::move(h)) {}
+            storage_impl(H &&h, Ts &&...ts) : super(std::move(ts)...), table(std::move(h)) {}
 
             table_type table;
 
